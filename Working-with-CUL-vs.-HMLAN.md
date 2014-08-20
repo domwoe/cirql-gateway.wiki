@@ -20,7 +20,7 @@ In the following I provide the necessary steps to set up a gateway based on a Be
 
 The cheapest solution.
 
-**Ressources**
+**Resources**
 
 https://git.zerfleddert.de/cgi-bin/gitweb.cgi/hmcfgusb
 http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
