@@ -15,3 +15,9 @@ In the following I provide the necessary steps to set up a gateway based on a Be
 * Needs Windows PC + Configuration Software to disable AES
 * Both BBB/RPi and HMLAN need to be connected to router
 * FHEM on BBB/RPi has to be configured with correct IP of HLAN
+
+### HM USB Configuration Adapter
+
+The cheapest solution.
+http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
+msg86075.html#msg86075
