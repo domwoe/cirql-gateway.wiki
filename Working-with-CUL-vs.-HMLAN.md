@@ -20,4 +20,4 @@ In the following I provide the necessary steps to set up a gateway based on a Be
 
 The cheapest solution.
 http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
-msg86075.html#msg86075
+http://forum.fhem.de/index.php/topic,13071.msg86075.html#msg86075
