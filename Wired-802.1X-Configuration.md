@@ -1,13 +1,13 @@
 ### /etc/wpa_supplicant.wired.conf
 -------------------------------------
-ctrl_interface=/var/run/wpa_supplicant
-ctrl_interface_group=root
-network={
-  key_mgmt=IEEE8021X
-  eap=MD5
-  identity="user"
-  password="password"
-}
+`ctrl_interface=/var/run/wpa_supplicant`
+`ctrl_interface_group=root`
+`network={`
+  `key_mgmt=IEEE8021X`
+  `eap=MD5`
+  `identity="user"`
+  `password="password"`
+`}`
 
 ***
 ### /etc/network/interfaces
