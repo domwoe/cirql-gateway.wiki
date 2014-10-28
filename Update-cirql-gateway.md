@@ -1,0 +1,1 @@
+To distribute an update of the cirql-gateway in the field the version number in package.json has to be increased and the version number has to be written to /gateways/version on Firebase 
