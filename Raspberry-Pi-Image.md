@@ -8,7 +8,7 @@ Software Installation:
 - FHEM Installation
 - FHEM-HMLAN Konfig: http://www.fhemwiki.de/wiki/HM-CFG-LAN_LAN_Konfigurations-Adapter#Einbindung_in_FHEM
 - Cirql-Gateway über GitHub laden
-- NodeJs "forever" installieren und starten
+- NodeJs "forever" global installieren und starten  (sudo npm -g install forever)
 - Logrotation aktivieren
 - Loggly Script für forever logfile ausführen, damit der sysdaemon erstellt wird: https://www.loggly.com/docs/configure-syslog-script/
 - Gegebenfalls "crontab" anpassen!
