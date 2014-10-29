@@ -5,8 +5,11 @@ Software Installation:
 - Set Timezone!
 - NodeJs v0.10.33
 `git clone https://github.com/joyent/node.git`
+
 `cd node`
+
 `git checkout v0.6.18 #Try checking nodejs.org for what the stable version is`
+
 ./configure && make && sudo make install
 - Hamachi  (hamachi-script installieren)
 - HMUSB Installation: http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
