@@ -14,6 +14,9 @@ Software Installation:
 `./configure && make && sudo make install`
 
 - Hamachi  (hamachi-script installieren)
+
+wget https://secure.logmein.com/labs/logmein-hamachi_2.1.0.119-1_armhf.deb
+
 - HMUSB Installation: http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
   Wichtig: Take the option "Start über FHEM Skript"!  http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter#Start_.C3.BCber_Fhem_Startskript
 - FHEM Installation
