@@ -4,6 +4,7 @@ Software Installation:
 - Extend Partition to max Size!
 - Set Timezone!
 - NodeJs v0.10.33
+
 `git clone https://github.com/joyent/node.git`
 
 `cd node`
