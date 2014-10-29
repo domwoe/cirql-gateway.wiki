@@ -27,6 +27,15 @@ http://www.fhemwiki.de/wiki/Raspberry_Pi
   Wichtig: Take the option "Start über FHEM Skript"!  http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter#Start_.C3.BCber_Fhem_Startskript
 
 - FHEM-HMLAN Konfig: http://www.fhemwiki.de/wiki/HM-CFG-LAN_LAN_Konfigurations-Adapter#Einbindung_in_FHEM
+
+`define hmusb HMLAN 127.0.0.1:1234`
+
+`attr hmusb hmId FAC111`
+
+`attr hmusb hmLanQlen 1_min`
+
+`attr hmusb wdTimer 25`
+
 - Cirql-Gateway über GitHub laden
 - NodeJs "forever" global installieren und starten  (sudo npm -g install forever)
 - Logrotation aktivieren
