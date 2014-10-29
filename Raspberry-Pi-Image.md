@@ -1,8 +1,8 @@
 Hardware: Raspberry Pi, SD-Card, HMUSB-Stick
 Software Installation:
 - Raspbian Image
-- Extend Partition to max Size!
-- Set Timezone!
+- Extend Partition to max Size mit raspi-config
+- Set Timezone mit raspi-config
 - NodeJs v0.10.33
 
 `git clone https://github.com/joyent/node.git`
@@ -15,7 +15,7 @@ Software Installation:
 
 - Hamachi  (hamachi-script installieren)
 
-wget https://secure.logmein.com/labs/logmein-hamachi_2.1.0.119-1_armhf.deb
+wget https://secure.logmein.com/labs/logmein-hamachi_2.1.0.130-1_armhf.deb
 
 - HMUSB Installation: http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
   Wichtig: Take the option "Start über FHEM Skript"!  http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter#Start_.C3.BCber_Fhem_Startskript
