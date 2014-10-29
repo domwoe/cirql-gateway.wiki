@@ -9,7 +9,7 @@ Software Installation:
 
 `cd node`
 
-`git checkout v0.6.18 #Try checking nodejs.org for what the stable version is`
+`git checkout v0.10.33 #Try checking nodejs.org for what the stable version is`
 
 `./configure && make && sudo make install`
 
