@@ -11,7 +11,8 @@ Software Installation:
 
 `git checkout v0.6.18 #Try checking nodejs.org for what the stable version is`
 
-./configure && make && sudo make install
+`./configure && make && sudo make install`
+
 - Hamachi  (hamachi-script installieren)
 - HMUSB Installation: http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
   Wichtig: Take the option "Start über FHEM Skript"!  http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter#Start_.C3.BCber_Fhem_Startskript
