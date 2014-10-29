@@ -1,7 +1,8 @@
 Hardware: Raspberry Pi, SD-Card, HMUSB-Stick
 Software Installation:
-- Minimal Raspbian Image
+- Raspbian Image
 - Extend Partition to max Size!
+- Set Timezone!
 - NodeJs v0.10.29
 - Hamachi  (hamachi-script installieren)
 - HMUSB Installation: http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
