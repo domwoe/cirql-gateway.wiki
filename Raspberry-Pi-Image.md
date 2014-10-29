@@ -47,3 +47,9 @@ Start der NodeJS app mit:
 forever start -w --watchDirectory . --spinSleepTime 5000 -l ~/cirql.log --append app.js
 
 Crontabs anpassen
+
+`SHELL=/bin/sh`
+
+`PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin`
+
+`@reboot 	 cd /home/pi/cirql-gateway/ && /usr/local/bin/forever start -c /usr/local/bin/node -w --watchDirectory . --spinSleepTime 5000 -l /home/pi/cirql.log --append /home/pi/cirql-gateway/app.js`
