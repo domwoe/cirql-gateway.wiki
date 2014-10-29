@@ -38,10 +38,12 @@ http://www.fhemwiki.de/wiki/Raspberry_Pi
 
 - Cirql-Gateway über GitHub laden
 - NodeJs "forever" global installieren und starten  (sudo npm -g install forever)
+  .foreverignore anlegen für .git folder
+
 - Logrotation aktivieren
 - Loggly Script für forever logfile ausführen, damit der sysdaemon erstellt wird: https://www.loggly.com/docs/configure-syslog-script/
 
 Start der NodeJS app mit:
-forever start -w --watchDirectory . --spinSleepTime 5000 -l ~/cirql.log -o ~/cirql.out -e ~/cirql.err --append app.js 
+forever start -w --watchDirectory . --spinSleepTime 5000 -l ~/cirql.log --append app.js
 
 Crontabs anpassen
