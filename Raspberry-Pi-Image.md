@@ -19,9 +19,13 @@ wget https://secure.logmein.com/labs/logmein-hamachi_2.1.0.130-1_armhf.deb
 
 sudo dpkg -i logmein-hamachi_2.1.0.119-1_armhf.deb
 
+- FHEM Installation
+
+http://www.fhemwiki.de/wiki/Raspberry_Pi
+
 - HMUSB Installation: http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter
   Wichtig: Take the option "Start über FHEM Skript"!  http://www.fhemwiki.de/wiki/HM-CFG-USB_USB_Konfigurations-Adapter#Start_.C3.BCber_Fhem_Startskript
-- FHEM Installation
+
 - FHEM-HMLAN Konfig: http://www.fhemwiki.de/wiki/HM-CFG-LAN_LAN_Konfigurations-Adapter#Einbindung_in_FHEM
 - Cirql-Gateway über GitHub laden
 - NodeJs "forever" global installieren und starten  (sudo npm -g install forever)
