@@ -57,5 +57,7 @@ Crontabs anpassen
 `CheckHamachi Script draufmachen und dann crontab`
 
 `SHELL=/bin/sh`
+
 `PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin`
+
 `*/9        *          *             *                *          ~/checkhamachi.sh >> ~/checkhamachiCron.log 2>&1`
