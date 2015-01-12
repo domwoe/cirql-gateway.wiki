@@ -54,7 +54,8 @@ Crontabs anpassen
 
 `@reboot 	 cd /home/pi/cirql-gateway/ && /usr/local/bin/forever start -c /usr/local/bin/node -w --watchDirectory . --spinSleepTime 5000 -l /home/pi/cirql.log --append /home/pi/cirql-gateway/app.js`
 
-CheckHamachi Script draufmachen und dann crontab
+`CheckHamachi Script draufmachen und dann crontab`
+
 SHELL=/bin/sh
 PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 */9        *          *             *                *          ~/checkhamachi.sh >> ~/checkhamachiCron.log 2>&1
